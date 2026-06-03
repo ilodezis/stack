@@ -1,0 +1,18 @@
+{
+  "name": "Ritual",
+  "short_name": "Ritual",
+  "description": "Ежедневные ритуалы: витамины, добавки и уходовые средства в одном приложении",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.png?v=12",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
